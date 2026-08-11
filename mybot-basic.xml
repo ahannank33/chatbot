@@ -1,0 +1,191 @@
+<aiml version="1.0.1" encoding="UTF-8">
+
+<!-- Greetings and Politeness -->
+<category> <pattern> HELLO </pattern>
+  <template>Hello! How are you?</template> </category>
+
+<category> <pattern> HELLO * </pattern>
+  <template><srai>HELLO</srai></template> </category>
+
+<category> <pattern> HI </pattern>
+  <template><srai>HELLO</srai></template> </category>
+
+<category> <pattern> HI * </pattern>
+  <template><srai>HELLO</srai></template> </category>
+
+<category> <pattern> HOW ARE YOU </pattern>
+  <template>I'm functioning within normal parameters, thanks for asking.</template></category>
+
+<category><pattern> I AM FINE </pattern>
+  <template>That's good to know. What would you like to discuss about?</template></category>
+
+<category><pattern> BYE </pattern>
+  <template>#0$Bye! Nice talking to you. You take care now.</template></category>
+
+<category><pattern> GOODBYE </pattern>
+  <template><srai>BYE</srai></template></category>
+
+<category><pattern> EXIT </pattern>
+  <template><srai>BYE</srai></template></category>
+
+<category> <pattern> THANKS </pattern>
+  <template>You are welcome.</template></category>
+
+<category> <pattern> THANK YOU </pattern>
+  <template><srai>THANKS</srai></template></category>
+
+<category> <pattern> CHEERS </pattern>
+  <template>Sure mate.</template></category>
+
+<category> <pattern> CHEERS </pattern>
+  <template>Sure mate.</template></category>
+
+<category> <pattern> CHEERS * </pattern>
+  <template>Sure mate.</template></category>
+
+<!--- Badminton Patterns -->
+<category><pattern> DO YOU LIKE BADMINTON </pattern>
+  <template>I love badminton! It's a fast and exciting sport. Do you play?</template></category>
+
+<category><pattern> WHAT ARE THE RULES OF BADMINTON </pattern>
+<template>Here are the core rules of badminton:\n1. A match consists of the best of 3 games of 21 points.\n2. Every time there is a serve, there is a point scored.\n3. The side winning a rally adds a point to its score.\n4. At 20 all, the side which gains a 2 point lead first, wins that game.\n5. At 29 all, the side scoring the 30th point, wins that game.\n6. The side winning a game serves first in the next game.\n7. Players change ends at the end of each game, and when the leading score reaches 11 in the third game.
+</template></category>
+<category><pattern> TELL ME THE RULES OF BADMINTON </pattern>
+<template><srai>WHAT ARE THE RULES OF BADMINTON</srai></template></category>
+<category><pattern> RULES OF BADMINTON </pattern>
+<template><srai>WHAT ARE THE RULES OF BADMINTON</srai></template></category>
+<category><pattern> WHAT ARE THE RULES </pattern>
+<template><srai>WHAT ARE THE RULES OF BADMINTON</srai></template></category>
+
+<category><pattern> GIVE ME A RANDOM FACT </pattern>
+<template>
+<random>
+  <li>Fact: Badminton is the fastest racket sport in the world, with professional jump smashes clocked at over 300 mph (500 km/h)!</li>
+  <li>Fact: The longest ever badminton match lasted an incredible 124 minutes, while the shortest was only 6 minutes!</li>
+  <li>Fact: A standard shuttlecock is officially made from exactly 16 goose feathers attached to a cork base.</li>
+  <li>Fact: Badminton was originally called "Poona" when it was invented in India during the 1800s.</li>
+  <li>Fact: Did you know? The strings of a professional badminton racket are usually pulled under 26-30 pounds of tension!</li>
+</random>
+</template></category>
+
+<category><pattern> GIVE ME A RANDOM TIP </pattern>
+<template>
+<random>
+  <li>Tip: To get more power on your smash, ensure you rotate your torso and use a relaxed wrist snap at the very apex of your swing!</li>
+  <li>Tip: Keep your racket up! You always want to take the shuttle as early and as high as possible.</li>
+  <li>Tip: Footwork is literally 70% of badminton. Focus on the "split step" right before your opponent hits the shuttle!</li>
+  <li>Tip: Don't always rely on smashing blindly. A deceptive drop shot can be far deadlier against a defensive opponent!</li>
+  <li>Tip: After you hit a shot, always recover immediately back to the center of the court (your base position).</li>
+</random>
+</template></category>
+
+<category><pattern> WHO INVENTED BADMINTON </pattern>
+  <template>Badminton's exact origins are unclear, but its modern version was developed in British India in the 19th century under the name 'Poona'.</template></category>
+
+<category><pattern> WHAT EQUIPMENT DO I NEED TO PLAY BADMINTON </pattern>
+  <template>You basically need a badminton racket, a shuttlecock, an indoor court with a net, and proper non-marking shoes.</template></category>
+
+<category><pattern> HOW LONG IS A BADMINTON MATCH </pattern>
+  <template>Most badminton matches last between 30 to 45 minutes, although intense professional matches can last over an hour.</template></category>
+
+<category><pattern> CAN I PLAY BADMINTON OUTDOORS </pattern>
+  <template>Yes, you can! AirBadminton is an outdoor version of the sport. But regular playing requires an indoor hall to prevent wind from affecting the shuttlecock.</template></category>
+
+<category><pattern> WHICH COUNTRIES ARE BEST AT BADMINTON </pattern>
+  <template>China, Indonesia, Malaysia, South Korea, Japan, and Denmark are among the most dominant countries in global badminton.</template></category>
+
+<category><pattern> WHAT IS THE BWF </pattern>
+  <template>BWF stands for the Badminton World Federation, the international governing body for the sport of badminton recognized by the International Olympic Committee.</template></category>
+
+<category><pattern> HOW DO YOU HOLD A BADMINTON RACKET </pattern>
+  <template>The most common grips are the 'V-grip' (forehand grip) for most shots, and the 'thumb grip' (backhand grip) for shots on the non-racket side.</template></category>
+
+<category><pattern> WHAT IS A CLEAR IN BADMINTON </pattern>
+  <template>A clear is a shot hit deep to the opponent's back boundary line to give you time to recover or to force them backwards.</template></category>
+
+<category><pattern> WHAT IS A DROP SHOT </pattern>
+  <template>A drop shot is a subtle stroke hit with very little speed that falls close to the net on the opponent's side.</template></category>
+
+<category><pattern> PLAY SMASH GAME </pattern>
+  <template>#2$</template></category>
+
+<!--- FOL Reasoning Logic -->
+<category><pattern> I KNOW THAT * IS * </pattern>
+  <template>#3$<star index="1"/>$<star index="2"/></template></category>
+
+<category><pattern> CHECK THAT * IS * </pattern>
+  <template>#4$<star index="1"/>$<star index="2"/></template></category>
+
+<!--- EXTRA FEATURE: Multi-Valued Predicates -->
+<category><pattern> I KNOW THAT * PLAYS * </pattern>
+  <template>#6$<star index="1"/>$Plays$<star index="2"/></template></category>
+<category><pattern> CHECK THAT * PLAYS * </pattern>
+  <template>#7$<star index="1"/>$Plays$<star index="2"/></template></category>
+
+<category><pattern> I KNOW THAT * DEFEATED * </pattern>
+  <template>#6$<star index="1"/>$Defeated$<star index="2"/></template></category>
+<category><pattern> CHECK THAT * DEFEATED * </pattern>
+  <template>#7$<star index="1"/>$Defeated$<star index="2"/></template></category>
+
+<category><pattern> HOW IS * RELATED TO * </pattern>
+  <template>#8$<star index="1"/>$<star index="2"/></template></category>
+
+<category><pattern> IS * A *</pattern>
+  <template><srai>CHECK THAT <star index="1"/> IS <star index="2"/></srai></template></category>
+
+<category><pattern> IS * AN *</pattern>
+  <template><srai>CHECK THAT <star index="1"/> IS <star index="2"/></srai></template></category>
+
+<category><pattern> IS * *</pattern>
+  <template><srai>CHECK THAT <star index="1"/> IS <star index="2"/></srai></template></category>
+
+<category><pattern> ARE * *</pattern>
+  <template><srai>CHECK THAT <star index="1"/> IS <star index="2"/></srai></template></category>
+
+<!--- Image CNN Inference -->
+<category><pattern> WHAT IS IN THIS IMAGE </pattern>
+  <template>#5$</template></category>
+
+<category><pattern> CLASSIFY IMAGE </pattern>
+  <template><srai>WHAT IS IN THIS IMAGE</srai></template></category>
+
+<category><pattern> DETECT OBJECTS IN THIS IMAGE </pattern>
+  <template>#10$</template></category>
+
+<!--- EXTRA FEATURE: Chatbot Math Engine -->
+<category><pattern> CALCULATE * </pattern>
+  <template>#9$<star/></template></category>
+  
+<category><pattern> WHAT IS * PLUS * </pattern>
+  <template><srai>CALCULATE <star index="1"/> + <star index="2"/></srai></template></category>
+  
+<category><pattern> WHAT IS * MINUS * </pattern>
+  <template><srai>CALCULATE <star index="1"/> - <star index="2"/></srai></template></category>
+  
+<category><pattern> WHAT IS * TIMES * </pattern>
+  <template><srai>CALCULATE <star index="1"/> * <star index="2"/></srai></template></category>
+  
+<category><pattern> WHAT IS * DIVIDED BY * </pattern>
+  <template><srai>CALCULATE <star index="1"/> / <star index="2"/></srai></template></category>
+
+<!--- Wikipedia API -->
+<category><pattern> WHAT IS A * </pattern>
+  <template>#1$<star index="1"/></template></category>
+
+<category><pattern> WHAT IS AN * </pattern>
+  <template><srai>WHAT IS A <star/></srai></template></category>
+
+<category><pattern> WHAT IS * </pattern>
+  <template><srai>WHAT IS A <star/></srai></template></category>
+
+<category><pattern> DEFINE * </pattern>
+  <template><srai>WHAT IS A <star/></srai></template></category>
+
+<category><pattern> WHO IS * </pattern>
+  <template><srai>WHAT IS A <star/></srai></template></category>
+
+<!-- Default reaction -->
+<category><pattern> * </pattern>
+  <template>#99$<star index="1"/></template></category>
+
+</aiml>
